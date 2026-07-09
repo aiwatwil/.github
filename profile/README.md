@@ -1,4 +1,4 @@
-## aiwatwilt
+## aiwatwil
 
 Kleine studio die lokaal MKB in de Achterhoek helpt **grip** te krijgen op processen en data — workflow-automatisering en heldere overzichten, met AI als gereedschap.
 
