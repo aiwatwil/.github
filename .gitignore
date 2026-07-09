@@ -1,0 +1,14 @@
+# Secrets — nooit committen (ook niet in een docs-repo)
+.env
+.env.*
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/*
+!.vscode/extensions.json
