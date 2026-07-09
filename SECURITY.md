@@ -5,7 +5,7 @@ We nemen beveiliging serieus. Vind je een kwetsbaarheid in een van onze reposito
 ## Hoe melden
 
 - **Bij voorkeur:** via GitHub *private vulnerability reporting*. Ga naar het tabblad **Security** van de betreffende repository en klik op **Report a vulnerability**.
-- **Zie je die knop niet?** Dat kan bij een privé-repository (de functie werkt alleen op openbare repos). Open dan in plaats daarvan een privé-melding op onze publieke [`.github`-repository → Report a vulnerability](https://github.com/aiwatwilt/.github/security/advisories/new). Vermeld daarin om welke repository het gaat.
+- **Zie je die knop niet?** Dat kan bij een privé-repository (de functie werkt alleen op openbare repos). Open dan in plaats daarvan een privé-melding op onze publieke [`.github`-repository → Report a vulnerability](https://github.com/aiwatwil/.github/security/advisories/new). Vermeld daarin om welke repository het gaat.
 
 ## Wat we vragen
 

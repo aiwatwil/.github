@@ -1,6 +1,6 @@
 # Bijdragen
 
-Deze organisatie hoort bij **aiwatwilt**, een kleine studio. De meeste repositories zijn privé en worden door het team onderhouden; externe bijdragen zijn welkom waar een repository openbaar is.
+Deze organisatie hoort bij **aiwatwil**, een kleine studio. De meeste repositories zijn privé en worden door het team onderhouden; externe bijdragen zijn welkom waar een repository openbaar is.
 
 ## Werkwijze
 
