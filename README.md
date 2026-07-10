@@ -1,15 +1,15 @@
 # .github
 
-Org-brede **community-health files** en het **organisatieprofiel** voor `aiwatwil`.
+Org-wide **community health files** and the **organization profile** for `aiwatwil`.
 
-Deze bestanden gelden als **standaard/fallback** voor alle repositories in de organisatie die zelf geen eigen versie hebben — een repo-eigen bestand wint altijd. Deze repository is bewust **openbaar**: dat is GitHub's voorwaarde om health files org-breed te laten gelden (ze werken daarna ook voor privé-repos). Zet hier daarom **geen** klantdata, secrets of interne details in.
+These files serve as the **default/fallback** for all repositories in the organization that don't have their own version — a repo-specific file always wins. This repository is deliberately **public**: that is GitHub's requirement for health files to apply org-wide (they then work for private repos too). So do **not** put any customer data, secrets, or internal details in here.
 
-| Bestand | Doel |
+| File | Purpose |
 |---|---|
-| `profile/README.md` | Openbare organisatiepagina (github.com/aiwatwil) |
-| `SECURITY.md` | Meldkanaal voor kwetsbaarheden (private vulnerability reporting) |
-| `CONTRIBUTING.md` | Werkwijze, branch-conventies, secret-regels |
-| `SUPPORT.md` | Waar je hulp krijgt |
-| `CODE_OF_CONDUCT.md` | Gedragscode |
-| `.github/PULL_REQUEST_TEMPLATE.md` | Standaard PR-omschrijving |
-| `.github/ISSUE_TEMPLATE/` | Issue-sjablonen |
+| `profile/README.md` | Public organization page (github.com/aiwatwil) |
+| `SECURITY.md` | Reporting channel for vulnerabilities (private vulnerability reporting) |
+| `CONTRIBUTING.md` | How we work, branch conventions, secret rules |
+| `SUPPORT.md` | Where to get help |
+| `CODE_OF_CONDUCT.md` | Code of conduct |
+| `.github/PULL_REQUEST_TEMPLATE.md` | Default PR description |
+| `.github/ISSUE_TEMPLATE/` | Issue templates |

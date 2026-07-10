@@ -1,18 +1,18 @@
-# Beveiliging
+# Security
 
-We nemen beveiliging serieus. Vind je een kwetsbaarheid in een van onze repositories, meld die dan **privé** — dus **niet** via een openbare issue of pull request.
+We take security seriously. If you find a vulnerability in one of our repositories, report it **privately** — so **not** through a public issue or pull request.
 
-## Hoe melden
+## How to report
 
-- **Bij voorkeur:** via GitHub *private vulnerability reporting*. Ga naar het tabblad **Security** van de betreffende repository en klik op **Report a vulnerability**.
-- **Zie je die knop niet?** Dat kan bij een privé-repository (de functie werkt alleen op openbare repos). Open dan in plaats daarvan een privé-melding op onze publieke [`.github`-repository → Report a vulnerability](https://github.com/aiwatwil/.github/security/advisories/new). Vermeld daarin om welke repository het gaat.
+- **Preferred:** via GitHub *private vulnerability reporting*. Go to the **Security** tab of the relevant repository and click **Report a vulnerability**.
+- **Don't see that button?** That can happen on a private repository (the feature only works on public repos). In that case, open a private report on our public [`.github` repository → Report a vulnerability](https://github.com/aiwatwil/.github/security/advisories/new) instead. Mention which repository it concerns.
 
-## Wat we vragen
+## What we ask
 
-- Genoeg detail om het probleem te reproduceren: stappen, impact, en de betrokken repository/versie.
-- Geef ons redelijk de tijd om het op te lossen vóór eventuele openbaarmaking.
+- Enough detail to reproduce the problem: steps, impact, and the affected repository/version.
+- Give us reasonable time to fix it before any disclosure.
 
-## Wat je van ons mag verwachten
+## What you can expect from us
 
-- We bevestigen je melding zo snel als redelijk mogelijk. We zijn een klein team en hanteren **geen 24/7-response** — beveiligingsmeldingen pakken we wél met voorrang op.
-- Er is (nog) geen bug-bountyprogramma, maar oprechte dank is er zeker.
+- We will confirm your report as quickly as reasonably possible. We are a small team and do **not** offer 24/7 response — but we do prioritize security reports.
+- There is no bug bounty program (yet), but sincere thanks is guaranteed.

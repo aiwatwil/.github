@@ -1,11 +1,11 @@
 ---
-name: Verzoek / idee
-about: Stel een verbetering of nieuwe feature voor
-title: "[idee] "
+name: Request / idea
+about: Suggest an improvement or new feature
+title: "[idea] "
 labels: enhancement
 ---
 
-**Wat zou je willen?**
+**What would you like?**
 
 
-**Waarom — welk probleem lost het op?**
+**Why — what problem does it solve?**
