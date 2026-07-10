@@ -1,18 +1,18 @@
-# Bijdragen
+# Contributing
 
-Deze organisatie hoort bij **aiwatwil**, een kleine studio. De meeste repositories zijn privé en worden door het team onderhouden; externe bijdragen zijn welkom waar een repository openbaar is.
+This organization belongs to **aiwatwil**, a small studio. Most repositories are private and maintained by the team; external contributions are welcome wherever a repository is public.
 
-## Werkwijze
+## How we work
 
-- Werk via een **feature-branch** en open een **pull request** — push niet direct naar `main`.
-- Branch-prefix: `bart/…`, `sven/…` of `agent/<onderwerp>`.
-- **Nederlandstalige** commits en PR-omschrijvingen; technische termen mogen Engels.
-- Houd wijzigingen klein en reviewbaar.
+- Work through a **feature branch** and open a **pull request** — do not push directly to `main`.
+- Branch prefix: `bart/…`, `sven/…` or `agent/<topic>`.
+- **English** commits and PR descriptions, and the entire code layer is in English; only end-user-facing site content stays in Dutch.
+- Keep changes small and reviewable.
 
-## Kwaliteit & veiligheid
+## Quality & security
 
-- **Nooit** secrets committen (`.env`, `.dev.vars`, tokens, sleutels, credentials). Onze code-repositories draaien `gitleaks` als pre-commit hook én in CI — een lek laat de build falen.
-- Committeerde je per ongeluk een secret? **Roteer of trek het in.** De regel weghalen is niet genoeg: git onthoudt de history.
-- **Mock-eerst:** niets tegen echte klant-endpoints vóór akkoord.
+- **Never** commit secrets (`.env`, `.dev.vars`, tokens, keys, credentials). Our code repositories run `gitleaks` as a pre-commit hook and in CI — a leak fails the build.
+- Accidentally committed a secret? **Rotate or revoke it.** Removing the line is not enough: git remembers the history.
+- **Mock-first:** nothing against real customer endpoints before sign-off.
 
-Zie ook de repository-specifieke `AGENTS.md` (spelregels) en `HANDOFF.md` (laatste stand) waar aanwezig.
+Also see the repository-specific `AGENTS.md` (ground rules) and `HANDOFF.md` (latest state) where present.

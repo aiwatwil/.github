@@ -1,12 +1,12 @@
-# .github/workflows/gitleaks.yml — server-side secret-scan (gratis op Free-private).
+# .github/workflows/gitleaks.yml — server-side secret scan (free on Free-private).
 #
-# WAAROM DE BINARY, NIET DE ACTION: gitleaks/gitleaks-action@v2 eist een GITLEAKS_LICENSE
-# zodra het account een ORGANISATIE is (custom EULA sinds v2). De gitleaks-CLI zelf blijft
-# MIT en heeft geen key nodig — dus we draaien de gepinde binary rechtstreeks. $0, geen key.
+# WHY THE BINARY, NOT THE ACTION: gitleaks/gitleaks-action@v2 requires a GITLEAKS_LICENSE
+# as soon as the account is an ORGANIZATION (custom EULA since v2). The gitleaks CLI itself stays
+# MIT and needs no key — so we run the pinned binary directly. $0, no key.
 #
-# Kosten: private repos krijgen 2.000 Actions-min/mnd op Free; een scan duurt < 1 min → praktisch gratis.
-# Hardening: enige third-party action (checkout) op commit-SHA gepind; permissions read-only;
-#            gitleaks-binary geverifieerd tegen SHA-256; job faalt bij een leak (exit 1).
+# Cost: private repos get 2,000 Actions-min/month on Free; a scan takes < 1 min → practically free.
+# Hardening: the only third-party action (checkout) is pinned to a commit SHA; permissions read-only;
+#            gitleaks binary verified against SHA-256; job fails on a leak (exit 1).
 name: gitleaks
 
 on:
@@ -27,15 +27,15 @@ jobs:
     timeout-minutes: 15
     env:
       GITLEAKS_VERSION: "8.30.1"
-      # SHA-256 van gitleaks_${VERSION}_linux_x64.tar.gz (officiele checksums.txt).
+      # SHA-256 of gitleaks_${VERSION}_linux_x64.tar.gz (official checksums.txt).
       GITLEAKS_SHA256: "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb"
     steps:
-      - name: Checkout (volledige history voor git-scan)
+      - name: Checkout (full history for git scan)
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           fetch-depth: 0
 
-      - name: Install gitleaks (gepinde versie + checksum)
+      - name: Install gitleaks (pinned version + checksum)
         run: |
           set -euo pipefail
           tarball="gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
@@ -46,7 +46,7 @@ jobs:
           sudo install -m 0755 gitleaks /usr/local/bin/gitleaks
           gitleaks version
 
-      - name: Run gitleaks (faalt bij een leak; laadt .gitleaks.toml automatisch)
+      - name: Run gitleaks (fails on a leak; loads .gitleaks.toml automatically)
         run: |
           set -euo pipefail
           gitleaks git . --redact --exit-code 1 --verbose

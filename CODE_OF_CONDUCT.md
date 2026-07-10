@@ -1,5 +1,5 @@
-# Gedragscode
+# Code of Conduct
 
-We houden het simpel en professioneel: ga respectvol met elkaar om, wees constructief, en houd communicatie zakelijk en vriendelijk. Ongewenst gedrag — intimidatie, discriminatie, persoonlijke aanvallen — hoort hier niet thuis.
+We keep it simple and professional: treat each other with respect, be constructive, and keep communication businesslike and friendly. Unwanted behavior — harassment, discrimination, personal attacks — has no place here.
 
-Problemen of zorgen? Neem contact op met het team via de kanalen in [SUPPORT.md](SUPPORT.md).
+Problems or concerns? Reach out to the team through the channels listed in [SUPPORT.md](SUPPORT.md).

@@ -1,8 +1,8 @@
 # Support
 
-Vragen over ons werk of over een lopend project? Neem contact op met je vaste aanspreekpunt binnen het team.
+Questions about our work or about an ongoing project? Reach out to your regular point of contact within the team.
 
-- **Beveiligingsmeldingen:** zie [SECURITY.md](SECURITY.md) — meld die privé, niet via een openbare issue.
-- **Bugs of verzoeken** in een openbare repository: open een issue.
+- **Security reports:** see [SECURITY.md](SECURITY.md) — report those privately, not through a public issue.
+- **Bugs or requests** in a public repository: open an issue.
 
-We zijn een klein team en werken zonder 24/7-support; we reageren zo snel als redelijk mogelijk.
+We are a small team and work without 24/7 support; we respond as quickly as reasonably possible.

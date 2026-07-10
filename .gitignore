@@ -1,4 +1,4 @@
-# Secrets — nooit committen (ook niet in een docs-repo)
+# Secrets — never commit (not even in a docs repo)
 .env
 .env.*
 *.pem

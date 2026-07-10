@@ -1,7 +1,7 @@
 ## aiwatwil
 
-Kleine studio die lokaal MKB in de Achterhoek helpt **grip** te krijgen op processen en data — workflow-automatisering en heldere overzichten, met AI als gereedschap.
+A small studio that helps local SMEs in the Achterhoek get a **grip** on their processes and data — workflow automation and clear overviews, with AI as a tool.
 
-We bouwen dingen die **werken en blijven werken** — betrouwbaarheid boven trucs.
+We build things that **work and keep working** — reliability over gimmicks.
 
-<sub>De meeste van onze repositories zijn privé (klant- en studiowerk). Deze organisatiepagina en de gedeelde spelregels zijn openbaar.</sub>
+<sub>Most of our repositories are private (customer and studio work). This organization page and the shared ground rules are public.</sub>

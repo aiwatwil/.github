@@ -1,12 +1,12 @@
-## Wat & waarom
-<!-- Korte omschrijving van de wijziging en de aanleiding. -->
+## What & why
+<!-- Short description of the change and the reason for it. -->
 
 ## Checklist
-- [ ] Feature-branch (`bart/…`, `sven/…`, `agent/…`), niet direct op `main`
-- [ ] Geen secrets/`.env`/sleutels in de diff (gitleaks groen)
-- [ ] Mock-eerst gerespecteerd (niets tegen echte klant-endpoints zonder akkoord)
-- [ ] Getest/geverifieerd — kort wat en hoe:
-- [ ] `HANDOFF.md` bijgewerkt indien relevant
+- [ ] Feature branch (`bart/…`, `sven/…`, `agent/…`), not directly on `main`
+- [ ] No secrets/`.env`/keys in the diff (gitleaks green)
+- [ ] Mock-first respected (nothing against real customer endpoints without sign-off)
+- [ ] Tested/verified — briefly what and how:
+- [ ] `HANDOFF.md` updated if relevant
 
-## Notities voor de reviewer
-<!-- Aandachtspunten, open vragen, screenshots. -->
+## Notes for the reviewer
+<!-- Points of attention, open questions, screenshots. -->

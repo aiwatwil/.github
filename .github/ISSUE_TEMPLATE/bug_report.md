@@ -1,18 +1,18 @@
 ---
-name: Bug melden
-about: Meld een probleem in een openbare repository
+name: Report a bug
+about: Report a problem in a public repository
 title: "[bug] "
 labels: bug
 ---
 
-**Wat gaat er mis?**
+**What's going wrong?**
 
 
-**Stappen om te reproduceren**
+**Steps to reproduce**
 1.
 2.
 
-**Verwacht gedrag**
+**Expected behavior**
 
 
-**Omgeving** (repository, versie, browser/OS indien relevant)
+**Environment** (repository, version, browser/OS if relevant)
