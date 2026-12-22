@@ -15,4 +15,4 @@ This organization belongs to **aiwatwil**, a small studio. Most repositories are
 - Accidentally committed a secret? **Rotate or revoke it.** Removing the line is not enough: git remembers the history.
 - **Mock-first:** nothing against real customer endpoints before sign-off.
 
-Also see the repository-specific `AGENTS.md` (ground rules) and `HANDOFF.md` (latest state) where present.
+Also see the repository-specific `AGENTS.md` (ground rules) and `docs/status.md` (latest state) where present.

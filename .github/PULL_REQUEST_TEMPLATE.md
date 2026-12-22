@@ -6,7 +6,7 @@
 - [ ] No secrets/`.env`/keys in the diff (gitleaks green)
 - [ ] Mock-first respected (nothing against real customer endpoints without sign-off)
 - [ ] Tested/verified — briefly what and how:
-- [ ] `HANDOFF.md` updated if relevant
+- [ ] `docs/status.md` updated if relevant
 
 ## Notes for the reviewer
 <!-- Points of attention, open questions, screenshots. -->
